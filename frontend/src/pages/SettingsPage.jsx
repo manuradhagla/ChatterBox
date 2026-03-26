@@ -2,13 +2,10 @@ import { THEMES } from "../constants";
 import { useThemeStore } from "../store/useThemeStore";
 import { Send } from "lucide-react";
 
-const PREVIEW_MESSAGES =[
-    { id: 1, content: "Hello! How's it going?", isSent: false },
+const PREVIEW_MESSAGES = [
+    { id: 1, content: "Hey! How's it going?", isSent: false },
     { id: 2, content: "I'm doing great! Just working on some new features.", isSent: true },
 ];
-    // useEffect(() => {
-    //     document.documentElement.setAttribute("data-theme", theme);
-    // }, [theme]);
 
 const SettingsPage = () => {
     const { theme, setTheme } = useThemeStore();
